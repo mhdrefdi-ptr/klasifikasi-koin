@@ -1,0 +1,29 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+disable_error_code = [
+  "arg-type",
+  "assignment",
+  "attr-defined",
+  "call-overload",
+]
+exclude = [
+  "^\\.venv/",
+  "^exports/",
+  "^datasets/",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+exclude = [
+  ".venv",
+  "exports",
+  "datasets",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
